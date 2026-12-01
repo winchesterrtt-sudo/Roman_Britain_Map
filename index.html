@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Britannia, AD 125 — zoomable map</title>
+<meta name="description" content="A large-format map of Roman Britain in AD 125: settlements, forts, roads, tribes, Hadrian's Wall and its milecastles. Zoom in to read every label.">
+<!-- Tell search engines the main page for this map is the Squarespace page that embeds it. -->
+<link rel="canonical" href="https://www.winchesterrtt.com/roman-map-of-britannia">
+<style>
+  :root {
+    --bg: #1b1a17;
+    --bar: #24221e;
+    --ink: #f1ece2;
+    --muted: #b9b0a0;
+    --accent: #c9a25a;
+    --line: #3a372f;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font: 15px/1.45 Georgia, "Times New Roman", serif; }
+  body { display: flex; flex-direction: column; }
+
+  header { display: flex; align-items: center; gap: 16px; padding: 10px 16px;
+    background: var(--bar); border-bottom: 1px solid var(--line); flex: 0 0 auto; }
+  header h1 { margin: 0; font-size: 18px; font-weight: normal; letter-spacing: .02em; }
+  header h1 span { color: var(--muted); font-size: 14px; margin-left: 8px; }
+  header .spacer { flex: 1; }
+  header .hint { color: var(--muted); font-size: 13px; }
+  button.link { background: none; border: 1px solid var(--line); color: var(--ink); font: inherit;
+    font-size: 13px; padding: 5px 12px; border-radius: 4px; cursor: pointer; }
+  button.link:hover, button.link:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+
+  #viewer { flex: 1 1 auto; position: relative; background: #e9e4d8; }
+  #loading { position: absolute; inset: 0; display: grid; place-items: center; color: #6b6458;
+    font-size: 15px; pointer-events: none; }
+
+  #about { position: absolute; top: 58px; right: 16px; width: min(420px, calc(100vw - 32px));
+    max-height: calc(100vh - 90px); overflow: auto; background: var(--bar); color: var(--ink);
+    border: 1px solid var(--line); border-radius: 6px; padding: 16px 18px; z-index: 10;
+    box-shadow: 0 8px 28px rgba(0,0,0,.45); }
+  #about[hidden] { display: none; }
+  #about h2 { margin: 0 0 8px; font-size: 16px; font-weight: normal; color: var(--accent); }
+  #about h3 { margin: 14px 0 6px; font-size: 14px; font-weight: normal; color: var(--accent); }
+  #about p, #about li { font-size: 13.5px; color: var(--ink); }
+  #about ul { padding-left: 18px; margin: 6px 0; }
+  #about .small { color: var(--muted); font-size: 12.5px; }
+  #about a { color: var(--accent); }
+
+  /* Embed mode (index.html?embed=1, e.g. inside a Squarespace page): no title bar,
+     just a floating "About & credits" button over the map. */
+  html.embed header { position: absolute; top: 10px; right: 10px; z-index: 11;
+    background: none; border: 0; padding: 0; }
+  html.embed header h1, html.embed header .hint, html.embed header .spacer { display: none; }
+  html.embed button.link { background: rgba(36,34,30,.88); }
+  html.embed #about { top: 50px; right: 10px; max-height: calc(100% - 60px); }
+
+  /* "Use Ctrl + scroll to zoom" message, shown in embed mode when someone scrolls over the map */
+  #scrollHint { position: absolute; inset: 0; display: grid; place-items: center; z-index: 9;
+    background: rgba(0,0,0,.45); color: #fff; font-size: 18px; text-align: center; padding: 20px;
+    opacity: 0; transition: opacity .25s; pointer-events: none; }
+  #scrollHint.show { opacity: 1; }
+
+  @media (max-width: 640px) {
+    header .hint { display: none; }
+    header h1 span { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Roman Britannia, AD 125 <span>under Hadrian</span></h1>
+  <div class="spacer"></div>
+  <div class="hint">Scroll or pinch to zoom · drag to move · double-click to zoom in</div>
+  <button class="link" id="aboutBtn" aria-expanded="false" aria-controls="about">About &amp; credits</button>
+</header>
+
+<div id="viewer"><div id="loading">Loading map…</div><div id="scrollHint"></div></div>
+
+<aside id="about" hidden>
+  <h2>About this map</h2>
+  <p>The Roman province of Britannia in AD 125, early in the reign of Hadrian, when his Wall was
+     being built: settlements from Londinium to the smallest villages, forts and legionary
+     fortresses, the road network, tribal territories, and the peoples beyond the frontier. The
+     print edition is A2 (420 × 594 mm); this viewer shows it at 300 dpi, so every label can be
+     read.</p>
+
+  <h3>Using the viewer</h3>
+  <ul>
+    <li id="zoomHelp">Scroll the mouse wheel, pinch, or use the + and − buttons to zoom.</li>
+    <li>Drag to move around. The small overview map shows where you are.</li>
+    <li>The house button resets the view; the corner button goes fullscreen.</li>
+  </ul>
+
+  <h3>Data sources</h3>
+  <ul>
+    <li><b>AWMC</b> (Ancient World Mapping Center, UNC Chapel Hill), from the Barrington Atlas,
+        with OpenStreetMap data (ODbL 1.0): coastline, rivers and inland water.</li>
+    <li><b>GEBCO 2026 Grid</b> (GEBCO Compilation Group): relief and bathymetry.</li>
+    <li><b>Digital Britannia</b> © Mike Haken 2026, Roman Roads Research Association (RRRA),
+        <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>,
+        <a href="https://roadsofromanbritain.org/digital-britannia/" target="_blank" rel="noopener">roadsofromanbritain.org</a>:
+        Roman roads (the main source wherever it has a road).</li>
+    <li><b>Itiner-e</b> (de Soto, Pažout, Brughmans et al. 2025, CC BY 4.0): roads missing from
+        Digital Britannia.</li>
+    <li><b>Major routes</b> numbered after I.D. Margary, <i>Roman Roads in Britain</i>.</li>
+    <li><b>Pleiades gazetteer</b> (CC BY 3.0), from the Barrington Atlas of the Greek and Roman
+        World (Talbert, ed., 2000): settlement locations.</li>
+    <li><b>Tribal territories</b>: the author's reconstruction from settlements attested to each tribe and
+        natural boundaries, using <b>OS Open Rivers</b>: contains OS data © Crown copyright and database
+        right 2026, licensed under the Open Government Licence v3.0.</li>
+  </ul>
+  <p class="small">Map by Mark Vickery. Zoom viewer: <a href="https://openseadragon.github.io/" target="_blank" rel="noopener">OpenSeadragon</a> (BSD licence).</p>
+</aside>
+
+<script>
+  // Embed mode: add ?embed=1 to the address (used for the Squarespace iframe).
+  var EMBED = /[?&]embed=(1|true)\b/i.test(location.search);
+  if (EMBED) document.documentElement.classList.add("embed");
+</script>
+<script src="https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js"></script>
+<script>
+  // Image size and tile layout written by scripts\web_tiles.py (see tiles/info.json).
+  var MAP = { width: 4961, height: 7016, tileSize: 512, format: "webp" };
+
+  var viewer = OpenSeadragon({
+    id: "viewer",
+    prefixUrl: "https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/images/",
+    tileSources: {
+      Image: {
+        xmlns: "http://schemas.microsoft.com/deepzoom/2008",
+        Url: "tiles/map_files/",
+        Format: MAP.format,
+        Overlap: "0",
+        TileSize: String(MAP.tileSize),
+        Size: { Width: String(MAP.width), Height: String(MAP.height) }
+      }
+    },
+    showNavigator: true,
+    navigatorPosition: "BOTTOM_RIGHT",
+    navigatorSizeRatio: 0.16,
+    maxZoomPixelRatio: 2,        // allow zooming to 2x the 300 dpi detail
+    visibilityRatio: 0.6,
+    constrainDuringPan: true,
+    animationTime: 0.6,
+    springStiffness: 9,
+    zoomPerScroll: 1.4,
+    gestureSettingsMouse: { clickToZoom: false, dblClickToZoom: true },
+    immediateRender: false,
+    crossOriginPolicy: false
+  });
+
+  // In embed mode a plain mouse-wheel scroll should scroll the Squarespace page, not zoom
+  // the map (otherwise visitors get stuck on the map). Ctrl/Cmd + scroll, trackpad pinch,
+  // the +/- buttons, double-click and touch pinch still zoom.
+  if (EMBED) {
+    var hint = document.getElementById("scrollHint"), hintTimer;
+    var key = /Mac|iPhone|iPad/.test(navigator.platform) ? "⌘" : "Ctrl";
+    hint.textContent = "Use " + key + " + scroll to zoom the map";
+    document.getElementById("zoomHelp").textContent =
+      "Hold " + key + " and scroll, pinch, double-click, or use the + and − buttons to zoom.";
+    viewer.addHandler("canvas-scroll", function (e) {
+      var ev = e.originalEvent;
+      if (ev.ctrlKey || ev.metaKey) return;          // zoom as normal (trackpad pinch sends ctrlKey)
+      e.preventDefaultAction = true;                 // don't zoom
+      e.preventDefault = false;                      // let the page behind scroll
+      hint.classList.add("show");
+      clearTimeout(hintTimer);
+      hintTimer = setTimeout(function () { hint.classList.remove("show"); }, 1200);
+    });
+  }
+
+  viewer.addOnceHandler("tile-loaded", function () {
+    var l = document.getElementById("loading");
+    if (l) l.remove();
+  });
+  viewer.addHandler("open-failed", function () {
+    document.getElementById("loading").textContent = "The map tiles could not be loaded.";
+  });
+
+  var btn = document.getElementById("aboutBtn"), panel = document.getElementById("about");
+  btn.addEventListener("click", function () {
+    panel.hidden = !panel.hidden;
+    btn.setAttribute("aria-expanded", String(!panel.hidden));
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !panel.hidden) { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); }
+  });
+</script>
+</body>
+</html>

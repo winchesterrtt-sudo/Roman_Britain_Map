@@ -1,0 +1,59 @@
+ROMAN BRITANNIA, AD 125 - ZOOMABLE MAP
+======================================
+
+A zoomable web version of Mark Vickery's A2 print map of the Roman province of Britannia in AD 125,
+early in the reign of Hadrian. It is shown on https://www.winchesterrtt.com/roman-map-of-britannia, which
+embeds this folder's index.html from GitHub Pages (repository winchesterrtt-sudo/Roman_Britain_Map).
+
+WHAT IS ON THE MAP
+- 727 settlements by type: 1 provincial capital (Londinium), 30 tribal capitals, 5 cities, 377 towns,
+  133 villages, 19 mansiones, 159 forts and 3 legionary fortresses (Isca, Deva, Eburacum).
+- Hadrian's Wall and its milecastles.
+- Roman roads, with the major trunk routes numbered after Margary.
+- Tribal territories and the peoples beyond the frontier.
+- Province and Empire boundaries in AD 125.
+- Latin names for rivers and seas, on shaded relief and bathymetry.
+- Extent: the Isles of Scilly and the Channel coast of Gaul north to the Forth-Clyde line.
+- Projection: Lambert conformal conic, standard parallels 50N and 56N.
+
+FILES
+- index.html: the viewer page (OpenSeadragon 4.1.1, loaded from jsDelivr). Add ?embed=1 to the
+  address for the Squarespace iframe: this hides the title bar, and plain scrolling then scrolls the
+  page (Ctrl/Cmd + scroll zooms).
+- tiles\map.dzi and tiles\map_files\: Deep Zoom tiles (WebP, 512 px, levels 0-13) of the map at
+  300 dpi (4961 x 7016 px), 201 tiles, about 5 MB.
+- tiles\info.json: size and tile settings written by the tiling script.
+- roman-britannia-map-ad-125.jpg: preview image for the Squarespace page (a crop around Hadrian's
+  Wall, not the whole map).
+- Roman_Britannia_page_text.md: SEO title and description, page heading, page text, embed code and
+  alt text for Squarespace.
+- README.md, readme.txt: this description.
+
+REBUILDING THE TILES
+From C:\Users\vicke\Documents\Rome\EMEA_Roman_Basemaps:
+  .venv\Scripts\python.exe scripts\web_tiles.py Britannia_125CE\Britannia_125CE.<date>.pdf Roman_Britannia_Webfiles
+If the image size changes, update MAP = { width, height } in index.html from tiles\info.json.
+
+SOURCES AND CREDITS
+- Coastline, rivers and inland water: Ancient World Mapping Center, University of North Carolina at
+  Chapel Hill (github.com/AWMC/geodata), derived from the Barrington Atlas of the Greek and Roman
+  World, with AWMC modifications to OpenStreetMap data (c) OpenStreetMap contributors, licensed under
+  the Open Database License (ODbL) 1.0.
+- Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
+- Roman roads for Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research
+  Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (engineered
+  roads layer). The licence is non-commercial: Digital Britannia, or anything derived from it, must
+  not be used in a website, app or print publication that charges a fee without Mike Haken's prior
+  written consent. This map uses it, so the same limit applies to the map (for example, selling
+  prints).
+- Other roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0, https://itiner-e.org;
+  simplified and clipped to the map extent.
+- Major route numbers: I.D. Margary, Roman Roads in Britain.
+- Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the
+  Barrington Atlas of the Greek and Roman World (Talbert, ed., 2000).
+- Tribal territories: the author's reconstruction from settlements attested to each tribe and
+  natural boundaries, using OS Open Rivers: contains OS data (c) Crown copyright and database right
+  2026, licensed under the Open Government Licence v3.0.
+- Zoom viewer: OpenSeadragon (BSD licence).
+
+Map (c) 2026 Mark Vickery.
