@@ -1,0 +1,92 @@
+PUTTING THE ROMAN BRITAIN MAP LIVE - GITHUB AND SQUARESPACE SETUP
+=================================================================
+
+The map is hosted in its own public GitHub repository, Roman_Britain_Map, using GitHub Pages. The
+Squarespace page Roman_Britain_Map (www.winchesterrtt.com/roman-map-of-britannia) shows it in an iframe.
+
+GitHub's website accepts at most 100 files per upload. The map has 207 files, so they are split into
+three ready-made batches in _github_upload\, each with the right folders inside.
+
+
+1. CREATE THE REPOSITORY
+------------------------
+1. Sign in at https://github.com.
+2. Click + (top right), then New repository.
+3. Repository name: Roman_Britain_Map
+   Description (optional): Zoomable map of Roman Britannia, AD 125
+4. Choose Public. GitHub Pages on a free account only works for public repositories.
+5. Leave "Add a README", ".gitignore" and "licence" UNTICKED (the README is in the upload).
+6. Click Create repository.
+
+
+2. UPLOAD THE FILES (THREE UPLOADS)
+-----------------------------------
+1. On the new, empty repository page, click the "uploading an existing file" link.
+2. In File Explorer, open _github_upload\upload_1_of_3 and select everything inside it (Ctrl+A).
+   That is .nojekyll, index.html, README.md, readme.txt and the tiles folder. Drag the selection
+   onto the GitHub page. Use Chrome or Edge, which keep the folders.
+3. Wait until all 67 files are listed, type a commit message such as "Upload 1 of 3", and click
+   Commit changes.
+4. Back on the repository's main page, click Add file, then Upload files.
+5. Open upload_2_of_3, drag the tiles folder inside it onto the page (70 files) and commit.
+6. Do the same with upload_3_of_3 (70 files).
+7. Check: the repository should show tiles/map_files/ with folders 0 to 13, and folder 13 should
+   hold 140 files.
+
+
+3. SWITCH ON GITHUB PAGES
+-------------------------
+1. In the repository, click Settings (top bar), then Pages (left menu).
+2. Under Build and deployment, set Source to "Deploy from a branch".
+3. Set Branch to main, folder / (root), and click Save.
+4. Wait 1-2 minutes, then refresh. The page should say:
+   "Your site is live at https://winchesterrtt-sudo.github.io/Roman_Britain_Map/"
+5. Open that address and check that the map loads and zooms. Then try
+   https://winchesterrtt-sudo.github.io/Roman_Britain_Map/?embed=1
+   which has no title bar, only a floating "About & credits" button.
+6. Optional: on the repository's main page, click the cog next to About, tick "Use your GitHub
+   Pages website" and save. The address then shows on the repository page.
+
+
+4. SQUARESPACE PAGE SETTINGS
+----------------------------
+1. In Squarespace, go to Pages. Add a page, or open the existing Roman_Britain_Map page.
+2. Click the page's cog (Settings):
+   - General: Page title Roman_Britain_Map (or "Roman Britain Map" for a tidier menu name).
+     URL slug: roman-map-of-britannia
+     (Squarespace page addresses use hyphens; an underscored slug would not match the address
+     in the map files.)
+   - SEO: paste the SEO title and description from Roman_Britannia_page_text.md.
+   - Social Image: upload roman-britannia-map-ad-125.jpg.
+   - Save.
+3. Edit the page:
+   - Add a Text block with the heading and introduction from Roman_Britannia_page_text.md.
+   - Add a Code block below it, with "Display Source" off, and paste:
+
+     <iframe src="https://winchesterrtt-sudo.github.io/Roman_Britain_Map/?embed=1"
+             title="Zoomable map of Roman Britannia in AD 125"
+             width="100%" height="900" style="border:0;display:block" loading="lazy" allowfullscreen></iframe>
+
+     The editor may not show the map; the live page will.
+   - Add a Text block below with "What's on the map", "How to use the map" and "Sources".
+   - Click Save, then Exit.
+4. Open https://www.winchesterrtt.com/roman-map-of-britannia in a private window and check:
+   - the map loads;
+   - Ctrl + scroll zooms;
+   - plain scrolling moves down the page;
+   - the About & credits button works.
+
+
+UPDATING THE MAP LATER
+----------------------
+1. Rebuild the tiles with scripts\web_tiles.py from the new PDF (see README.md).
+2. In the repository, upload the changed files over the old ones in the same batches. GitHub
+   replaces files that have the same names.
+3. GitHub caches files for up to 10 minutes. If the old map still shows, press Ctrl+Shift+R.
+
+
+DO NOT UPLOAD
+-------------
+These are only for you: Roman_Britannia_page_text.md, Webpage_blurb.txt, GitHub_upload_steps.md,
+Github_setup_instructions.txt, roman-britannia-map-ad-125.jpg, and the _github_upload folder itself
+(upload only what is inside its batch folders).
