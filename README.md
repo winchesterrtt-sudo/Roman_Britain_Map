@@ -6,6 +6,8 @@ embeds this folder's `index.html` from GitHub Pages (repository winchesterrtt-su
 
 ## What is on the map
 
+From the original backing data of over 960 individual sites, the 125CE and Britannia filtered map shows the following:
+
 - 727 settlements by type: 1 provincial capital (Londinium), 30 tribal capitals, 5 cities, 377 towns,
   133 villages, 19 mansiones, 159 forts and 3 legionary fortresses (Isca, Deva, Eburacum).
 - Hadrian's Wall and its milecastles.

@@ -1,0 +1,129 @@
+ROMAN MAP OF BRITANNIA - FULL PAGE TEXT
+Text for https://www.winchesterrtt.com/roman-map-of-britannia
+Paste the parts above the map into a Text block above the Code block, and the rest into a Text block
+below it. Lines in CAPITALS are headings: use Heading 2 (or Heading 3) in Squarespace.
+Counts are from the map legend (edition of 1 December 2026).
+
+=====================================================================================================
+ABOVE THE MAP
+=====================================================================================================
+
+ROMAN BRITANNIA IN AD 125 - AN INTERACTIVE MAP
+
+This is a detailed map of the Roman province of Britannia in AD 125, early in the reign of the
+emperor Hadrian. Eighty years after the Claudian invasion of AD 43, the south and the Midlands were
+settled civilian country of towns, villas and roads. Three legions held the frontier zones from
+their fortresses at Isca, Deva and Eburacum, and a new stone wall was rising across the north from
+the Solway to the Tyne.
+
+The map was drawn for print at A2 size (420 x 594 mm) and is shown here in full at 300 dpi. Zoom in
+anywhere to read every town, fort, road, river and tribe.
+
+=====================================================================================================
+BELOW THE MAP
+=====================================================================================================
+
+HOW TO USE THE MAP
+
+- Zoom: hold Ctrl (Cmd on a Mac) and scroll the mouse wheel, pinch on a phone, tablet or trackpad,
+  double-click, or use the + and - buttons in the top-left corner.
+- Move around: click and drag the map. The small overview map in the bottom-right corner shows
+  where you are.
+- The house button returns to the whole map, and the corner button opens it full screen.
+- The "About & credits" button on the map gives a short summary of its sources.
+- Plain scrolling moves down this page rather than zooming, so you won't get stuck on the map.
+
+WHAT'S ON THE MAP
+
+From the original backing data of over 960 individual sites, the 125CE and Britannia filtered map shows the following:
+
+Settlements. 727 places are marked, each with a symbol for its type:
+- Londinium, the provincial capital
+- 30 tribal capitals (civitas capitals), such as Venta Belgarum, Corinium and Isurium Brigantum
+- 5 cities
+- 377 towns
+- 133 villages
+- 19 mansiones (official road stations)
+- 159 forts
+- the 3 legionary fortresses and their legions: Isca (II Augusta), Deva (XX Valeria Victrix) and
+  Eburacum (VI Victrix)
+Places are labelled with their Latin names where these are known.
+
+Hadrian's Wall. The milecastles along the Wall and down the Cumbrian coast are marked, with the forts
+and towns of the frontier zone, from Arbeia at the mouth of the Tyne to Maia (Bowness-on-Solway) at its western end.
+
+Roads. The Roman road network is shown in grey. The great trunk routes are drawn in black and numbered
+after Ivan Margary's classic survey: Watling Street, Ermine Street, the Fosse Way, Stane Street and
+the rest. They link London to Canterbury, Chester, York, Lincoln, Exeter and the Wall.
+
+Tribes and frontiers. The map shows the tribal territories of the Britons, from the Dumnonii of the
+south-west and the Cantiaci of Kent to the Brigantes of the Pennines. It also shows the peoples beyond
+the frontier, such as the Votadini, Selgovae and Novantae. The province and the outer boundary of the
+Empire are marked as they stood in AD 125.
+
+Land and sea. Rivers and seas carry their Latin names, such as Mare Britannicum, Mare Germanicum and
+Mare Hibernicum. They sit on shaded relief of the hills and the sea floor. The map runs from the
+Isles of Scilly and the Channel coast of Gaul in the south to the Forth-Clyde line in the north.
+
+HOW THE MAP CAME TO BE
+
+The map grew out of a larger project to map the whole Roman Empire in AD 125. Britannia was then
+redrawn on its own at a much larger scale, so it could show far more detail than an empire-wide map
+allows.
+
+The base is modern open data:
+- the coastline, rivers and lakes from the Ancient World Mapping Center;
+- relief and sea-floor depths from the GEBCO global grid.
+These are drawn in a Lambert conformal conic projection, which keeps shapes and distances true
+across Britain to within 0.2%.
+
+Settlements were compiled site by site into a gazetteer. Each site was recorded with its Latin and
+modern names, its type, its tribe and the dates it was in use. Only places occupied in AD 125 appear
+on the map. Their positions come mainly from the Pleiades gazetteer of ancient places.
+
+The roads come from the Roman Roads Research Association's "Digital Britannia", a new survey of
+Roman Britain's roads based on modern lidar and fieldwork. Wherever it records a road, its line is
+used. Gaps were filled from the Itiner-e dataset of Roman roads across the Empire. The Margary trunk
+routes were then traced over the merged network.
+
+The tribal territories are the author's own reconstruction. Ancient writers name the tribes but do
+not draw their borders. The lines here were placed to:
+- follow natural boundaries such as rivers, estuaries and uplands;
+- keep together the settlements attested for each tribe.
+Several boundaries follow river courses from Ordnance Survey data, for example the Lea between the
+Catuvellauni and the Trinovantes. Tribal borders in Roman Britain are uncertain, so treat these lines
+as a reasoned best estimate, not as fact.
+
+The map was built up layer by layer (relief, water, borders, roads, settlements and labels). It was
+then refined through many small revisions to line weights, symbols and label positions until every
+name could be read at print size.
+
+SOURCES
+
+- Coastline, rivers and inland water: Ancient World Mapping Center, University of North Carolina at
+  Chapel Hill (github.com/AWMC/geodata), derived from the Barrington Atlas of the Greek and Roman
+  World, with AWMC modifications to OpenStreetMap data (c) OpenStreetMap contributors, licensed under
+  the Open Database License (ODbL) 1.0.
+- Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
+- Roman roads for Britannia: "Digital Britannia" (c) Mike Haken 2026, Roman Roads Research
+  Association (RRRA), roadsofromanbritain.org, CC BY-NC 4.0.
+- Other roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0, itiner-e.org;
+  simplified and clipped to the map extent.
+- Trunk road numbers: I. D. Margary, Roman Roads in Britain.
+- Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the
+  Barrington Atlas of the Greek and Roman World (Talbert, ed., 2000).
+- Tribal territories: the author's reconstruction from attested settlements and natural boundaries,
+  using OS Open Rivers: contains OS data (c) Crown copyright and database right 2026, licensed under
+  the Open Government Licence v3.0.
+
+CREDITS AND USE
+
+Map by Mark Vickery, (c) 2026. The zoomable viewer uses OpenSeadragon (BSD licence).
+
+The road data from Digital Britannia is licensed for non-commercial use only. This map may be viewed
+and shared freely for personal, educational and research use, with credit. It may not be used in any
+website, app or publication that charges a fee.
+
+Thanks to the Ancient World Mapping Center, the GEBCO Compilation Group, the Roman Roads Research
+Association and Mike Haken, the Itiner-e team, the Pleiades project and Ordnance Survey for making
+their data openly available.

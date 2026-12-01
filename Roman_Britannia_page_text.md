@@ -35,6 +35,8 @@ the Channel coast of Gaul to the Forth and Clyde. Drawn as an A2 print map, it i
 
 ### What's on the map
 
+From the original backing data of over 960 individual sites, the 125CE and Britannia filtered map shows the following:
+
 - **727 settlements**, each marked by type: Londinium as the provincial capital, 30 tribal capitals,
   5 cities, 377 towns, 133 villages, 19 mansiones and 159 forts.
 - **The three legionary fortresses** of AD 125: Isca (II Augusta), Deva (XX Valeria Victrix) and
