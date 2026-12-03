@@ -18,6 +18,8 @@ From the original backing data of over 960 individual sites, the 125CE and Brita
 - Extent: the Isles of Scilly and the Channel coast of Gaul north to the Forth–Clyde line.
 - Projection: Lambert conformal conic, standard parallels 50°N and 56°N.
 
+Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
+
 ## Files
 
 | File | What it is |

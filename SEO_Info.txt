@@ -1,0 +1,18 @@
+SEO INFO - ROMAN BRITAIN MAP, AD 125
+Paste into Squarespace: Pages > the page's cog > SEO (and General for the page title and URL slug).
+Last updated: 02/12/2026 (copied from Roman_Britannia_page_text.md)
+
+PAGE TITLE
+Roman_Britain_Map (navigation title: Roman Britain Map)
+
+URL SLUG
+roman-map-of-britannia
+
+SEO TITLE (recommended, 55 characters)
+Roman Britain Map AD 125 – Zoomable High-Resolution Map
+
+SEO TITLE (shorter alternative, 28 characters)
+Map of Roman Britain, AD 125
+
+SEO DESCRIPTION (159 characters)
+Explore a detailed, zoomable map of Roman Britain in AD 125: Hadrian's Wall and its milecastles, Roman roads, tribes, forts and over 700 towns and settlements.

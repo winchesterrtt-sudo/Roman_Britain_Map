@@ -16,6 +16,7 @@ From the original backing data of over 960 individual sites, the 125CE and Brita
 - Latin names for rivers and seas, on shaded relief and bathymetry.
 - Extent: the Isles of Scilly and the Channel coast of Gaul north to the Forth-Clyde line.
 - Projection: Lambert conformal conic, standard parallels 50N and 56N.
+Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
 
 FILES
 - index.html: the viewer page (OpenSeadragon 4.1.1, loaded from jsDelivr). Add ?embed=1 to the

@@ -5,6 +5,8 @@ Counts are taken from the map legend (edition of 1 Dec 2026). Update them if the
 
 ## SEO settings (page settings → SEO)
 
+**The SEO names and descriptions are kept in `SEO_Info.txt` (Mark, 02/12/2026); update that file first. The copy below is for reference.**
+
 **SEO title** (55 characters):
 Roman Britain Map AD 125 – Zoomable High-Resolution Map
 
@@ -48,6 +50,8 @@ From the original backing data of over 960 individual sites, the 125CE and Brita
 - **The province and the Empire's outer boundary** in AD 125.
 - **Rivers and seas with their Latin names**, such as Mare Britannicum, Mare Germanicum and
   Mare Hibernicum, on shaded relief of the land and sea floor.
+
+Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
 
 ### How to use the map
 

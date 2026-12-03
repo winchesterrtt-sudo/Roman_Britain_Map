@@ -47,7 +47,7 @@ Settlements. 727 places are marked, each with a symbol for its type:
 - 159 forts
 - the 3 legionary fortresses and their legions: Isca (II Augusta), Deva (XX Valeria Victrix) and
   Eburacum (VI Victrix)
-Places are labelled with their Latin names where these are known.
+Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.
 
 Hadrian's Wall. The milecastles along the Wall and down the Cumbrian coast are marked, with the forts
 and towns of the frontier zone, from Arbeia at the mouth of the Tyne to Maia (Bowness-on-Solway) at its western end.
