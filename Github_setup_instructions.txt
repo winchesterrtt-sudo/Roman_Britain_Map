@@ -87,6 +87,6 @@ UPDATING THE MAP LATER
 
 DO NOT UPLOAD
 -------------
-These are only for you: Roman_Britannia_page_text.md, Webpage_blurb.txt, GitHub_upload_steps.md,
+These are only for you: Roman_Britannia_page_text.md, Page_Blurb.txt, GitHub_upload_steps.md,
 Github_setup_instructions.txt, roman-britannia-map-ad-125.jpg, and the _github_upload folder itself
 (upload only what is inside its batch folders).

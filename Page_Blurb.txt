@@ -23,7 +23,7 @@ anywhere to read every town, fort, road, river and tribe.
 BELOW THE MAP
 =====================================================================================================
 
-HOW TO USE THE MAP
+HOW TO USE THIS PAGE
 
 - Zoom: hold Ctrl (Cmd on a Mac) and scroll the mouse wheel, pinch on a phone, tablet or trackpad,
   double-click, or use the + and - buttons in the top-left corner.
@@ -112,6 +112,9 @@ SOURCES
 - Trunk road numbers: I. D. Margary, Roman Roads in Britain.
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the
   Barrington Atlas of the Greek and Roman World (Talbert, ed., 2000).
+- Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
+  (Meeks, Scheidel, Weiland and Arcenas 2014), CC BY 3.0, https://purl.stanford.edu/mn425tz9757;
+  modelling conditions around AD 200.
 - Tribal territories: the author's reconstruction from attested settlements and natural boundaries,
   using OS Open Rivers: contains OS data (c) Crown copyright and database right 2026, licensed under
   the Open Government Licence v3.0.

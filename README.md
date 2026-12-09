@@ -14,6 +14,8 @@ From the original backing data of over 960 individual sites, the 125CE and Brita
 - Roman roads, with the major trunk routes numbered after Margary.
 - Tribal territories and the peoples beyond the frontier.
 - Province and Empire boundaries in AD 125.
+- Sea routes (ORBIS) and the bases of the Classis Britannica, the British fleet (Gesoriacum, Dubris,
+  Portus Lemanis).
 - Latin names for rivers and seas, on shaded relief and bathymetry.
 - Extent: the Isles of Scilly and the Channel coast of Gaul north to the Forth–Clyde line.
 - Projection: Lambert conformal conic, standard parallels 50°N and 56°N.
@@ -36,7 +38,7 @@ Due to space limitations we have only added settlement names where we have a rea
 From `C:\Users\vicke\Documents\Rome\EMEA_Roman_Basemaps`:
 
 ```
-.venv\Scripts\python.exe scripts\web_tiles.py Britannia_125CE\Britannia_125CE.<date>.pdf Roman_Britannia_Webfiles
+.venv\Scripts\python.exe scripts\web_tiles.py Britannia_125CE\Britannia_125CE.<date>.pdf Britannia_125CE\WebFiles
 ```
 
 If the image size changes, update `MAP = { width, height }` in `index.html` from `tiles/info.json`.
@@ -58,6 +60,10 @@ If the image size changes, update `MAP = { width, height }` in `index.html` from
 - Major route numbers: I.D. Margary, *Roman Roads in Britain*.
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the Barrington
   Atlas of the Greek and Roman World (Talbert, ed., 2000).
+- Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
+  (Meeks, Scheidel, Weiland and Arcenas 2014), CC BY 3.0, https://purl.stanford.edu/mn425tz9757;
+  route geometry from github.com/emeeks/orbis_v2 (Elijah Meeks, MIT licence). Models conditions
+  around AD 200.
 - Tribal territories: the author's reconstruction from settlements attested to each tribe and natural
   boundaries, using OS Open Rivers: contains OS data © Crown copyright and database right 2026, licensed
   under the Open Government Licence v3.0.

@@ -69,6 +69,9 @@ CC BY-NC 4.0 (roadsofromanbritain.org/digital-britannia), with Itiner-e (de Soto
 Brughmans et al. 2025, CC BY 4.0) for roads it does not cover.
 Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
 (Talbert, ed., 2000).
+Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
+(Meeks, Scheidel, Weiland and Arcenas 2014, CC BY 3.0, https://purl.stanford.edu/mn425tz9757),
+modelling conditions around AD 200.
 Tribal territories: the author's reconstruction from settlements attested to each tribe and natural
 boundaries, using OS Open Rivers: contains OS data © Crown copyright and database right 2026, licensed
 under the Open Government Licence v3.0.
