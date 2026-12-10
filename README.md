@@ -8,8 +8,8 @@ embeds this folder's `index.html` from GitHub Pages (repository winchesterrtt-su
 
 From the original backing data of over 960 individual sites, the 125CE and Britannia filtered map shows the following:
 
-- 727 settlements by type: 1 provincial capital (Londinium), 30 tribal capitals, 5 cities, 377 towns,
-  133 villages, 19 mansiones, 159 forts and 3 legionary fortresses (Isca, Deva, Eburacum).
+- 698 settlements by type: 1 provincial capital (Londinium), 29 tribal capitals, 17 cities, 358 towns,
+  131 villages, 19 mansiones, 140 forts and 3 legionary fortresses (Isca, Deva, Eburacum).
 - Hadrian's Wall and its milecastles.
 - Roman roads, with the major trunk routes numbered after Margary.
 - Tribal territories and the peoples beyond the frontier.

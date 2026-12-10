@@ -37,14 +37,14 @@ WHAT'S ON THE MAP
 
 From the original backing data of over 960 individual sites, the 125CE and Britannia filtered map shows the following:
 
-Settlements. 727 places are marked, each with a symbol for its type:
+Settlements. 698 places are marked, each with a symbol for its type:
 - Londinium, the provincial capital
-- 30 tribal capitals (civitas capitals), such as Venta Belgarum, Corinium and Isurium Brigantum
-- 5 cities
-- 377 towns
-- 133 villages
+- 29 tribal capitals (civitas capitals), such as Venta Belgarum, Corinium and Isurium Brigantum
+- 17 cities
+- 358 towns
+- 131 villages
 - 19 mansiones (official road stations)
-- 159 forts
+- 140 forts
 - the 3 legionary fortresses and their legions: Isca (II Augusta), Deva (XX Valeria Victrix) and
   Eburacum (VI Victrix)
 Due to space limitations we have only added settlement names where we have a reasonable certainty it was the correct name in antiquity.

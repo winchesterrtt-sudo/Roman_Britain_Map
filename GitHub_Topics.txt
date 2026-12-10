@@ -1,0 +1,26 @@
+GitHub_Topics.txt - Roman Britain, AD 125 map
+Last_Updated: 04/12/2026 23:20
+
+Paste the line below into the Topics box on the repository's About cog (not the SEO keywords: those are for Squarespace).
+GitHub allows at most 20 topics per repository. Each must be lowercase, with hyphens instead of spaces, and no longer than 50 characters.
+
+roman-britain roman-map britannia hadrians-wall roman-roads roman-forts roman-history ancient-rome historical-map interactive-map zoomable-map openseadragon deep-zoom tribes roman-settlements open-data javascript
+
+One per line (if the box takes only one at a time):
+roman-britain
+roman-map
+britannia
+hadrians-wall
+roman-roads
+roman-forts
+roman-history
+ancient-rome
+historical-map
+interactive-map
+zoomable-map
+openseadragon
+deep-zoom
+tribes
+roman-settlements
+open-data
+javascript

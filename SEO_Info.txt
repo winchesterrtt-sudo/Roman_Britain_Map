@@ -16,4 +16,4 @@ Social sharing text: Roman Britain in AD 125, under Hadrian, on one zoomable map
 Embed code for Squarespace (Code block):
 <iframe src="https://winchesterrtt-sudo.github.io/Roman_Britain_Map/?embed=1" title="Roman Britain, AD 125 - zoomable map" width="100%" height="800" style="border:0;display:block" loading="lazy"></iframe>
 
-Note: counts (727 settlements) are from the 03/12/2026 edition; update them if the map changes.
+Note: counts (698 settlements) are from the 10/12/2026 edition; update them if the map changes.
