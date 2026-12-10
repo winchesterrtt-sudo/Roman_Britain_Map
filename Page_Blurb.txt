@@ -105,11 +105,12 @@ SOURCES
   World, with AWMC modifications to OpenStreetMap data (c) OpenStreetMap contributors, licensed under
   the Open Database License (ODbL) 1.0.
 - Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
-- Roman roads for Britannia: "Digital Britannia" (c) Mike Haken 2026, Roman Roads Research
+- Roman roads for Britannia, and some settlement locations and identifications: "Digital Britannia" (c) Mike Haken 2026, Roman Roads Research
   Association (RRRA), roadsofromanbritain.org, CC BY-NC 4.0.
 - Other roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0, itiner-e.org;
   simplified and clipped to the map extent.
 - Trunk road numbers: I. D. Margary, Roman Roads in Britain.
+- Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the
   Barrington Atlas of the Greek and Roman World (Talbert, ed., 2000).
 - Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World

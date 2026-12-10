@@ -44,15 +44,16 @@ SOURCES AND CREDITS
   World, with AWMC modifications to OpenStreetMap data (c) OpenStreetMap contributors, licensed under
   the Open Database License (ODbL) 1.0.
 - Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
-- Roman roads for Britannia: Digital Britannia (c) Mike Haken 2026, Roman Roads Research
+- Roman roads for Britannia, and some settlement locations and identifications: Digital Britannia (c) Mike Haken 2026, Roman Roads Research
   Association (RRRA), CC BY-NC 4.0, https://roadsofromanbritain.org/digital-britannia/ (engineered
-  roads layer). The licence is non-commercial: Digital Britannia, or anything derived from it, must
+  roads layer and settlement table). The licence is non-commercial: Digital Britannia, or anything derived from it, must
   not be used in a website, app or print publication that charges a fee without Mike Haken's prior
   written consent. This map uses it, so the same limit applies to the map (for example, selling
   prints).
 - Other roads: Itiner-e (de Soto, Pazout, Brughmans et al. 2025), CC BY 4.0, https://itiner-e.org;
   simplified and clipped to the map extent.
 - Major route numbers: I.D. Margary, Roman Roads in Britain.
+- Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 - Settlement coordinates: Pleiades gazetteer (pleiades.stoa.org), CC BY 3.0, derived from the
   Barrington Atlas of the Greek and Roman World (Talbert, ed., 2000).
 - Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World

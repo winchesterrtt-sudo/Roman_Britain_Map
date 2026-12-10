@@ -64,9 +64,10 @@ full screen.
 Coastline, rivers and inland water: Ancient World Mapping Center, UNC Chapel Hill, derived from the
 Barrington Atlas of the Greek and Roman World, with OpenStreetMap data (ODbL 1.0).
 Relief and bathymetry: GEBCO 2026 Grid, GEBCO Compilation Group.
-Roman roads: Digital Britannia © Mike Haken 2026, Roman Roads Research Association (RRRA),
+Roman roads, and some settlement locations and identifications: Digital Britannia © Mike Haken 2026, Roman Roads Research Association (RRRA),
 CC BY-NC 4.0 (roadsofromanbritain.org/digital-britannia), with Itiner-e (de Soto, Pažout,
 Brughmans et al. 2025, CC BY 4.0) for roads it does not cover.
+Station names: Antonine Itinerary (ed. O. Cuntz, Itineraria Romana I, 1929).
 Settlement locations: Pleiades gazetteer (CC BY 3.0), derived from the Barrington Atlas
 (Talbert, ed., 2000).
 Sea routes and sailing times: ORBIS, the Stanford Geospatial Network Model of the Roman World
