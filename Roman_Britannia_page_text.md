@@ -5,7 +5,7 @@ Counts are taken from the map legend (edition of 1 Dec 2026). Update them if the
 
 ## SEO settings (page settings → SEO)
 
-**The SEO names and descriptions are kept in `SEO_Info.txt` (Mark, 02/12/2026); update that file first. The copy below is for reference.**
+**The SEO names and descriptions are kept in `SEO_Info.txt` (02/12/2026); update that file first. The copy below is for reference.**
 
 **SEO title** (55 characters):
 Roman Britain Map AD 125 – Zoomable High-Resolution Map
@@ -60,6 +60,8 @@ Drag to move around; the small overview map shows where you are. The corner butt
 full screen.
 
 ### Sources
+
+Compiled from ancient writers and modern reference works.
 
 Coastline, rivers and inland water: Ancient World Mapping Center, UNC Chapel Hill, derived from the
 Barrington Atlas of the Greek and Roman World, with OpenStreetMap data (ODbL 1.0).

@@ -100,6 +100,8 @@ name could be read at print size.
 
 SOURCES
 
+Compiled from ancient writers and modern reference works.
+
 - Coastline, rivers and inland water: Ancient World Mapping Center, University of North Carolina at
   Chapel Hill (github.com/AWMC/geodata), derived from the Barrington Atlas of the Greek and Roman
   World, with AWMC modifications to OpenStreetMap data (c) OpenStreetMap contributors, licensed under
@@ -122,7 +124,7 @@ SOURCES
 
 CREDITS AND USE
 
-Map by Mark Vickery, (c) 2026. The zoomable viewer uses OpenSeadragon (BSD licence).
+Mark Vickery, (c) 2026. The zoomable viewer uses OpenSeadragon (BSD licence).
 
 The road data from Digital Britannia is licensed for non-commercial use only. This map may be viewed
 and shared freely for personal, educational and research use, with credit. It may not be used in any
